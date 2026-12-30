@@ -124,11 +124,12 @@ function App({ children }) {
                 { (admin || volunteer) && <CurrentUserButton /> }
             </header>
             {/* New Beeline took melittologist.org at cutover on 3 November 2026; this
-                interface stays at old.melittologist.org for volunteer determinations
-                through December 2026. Remove the notice when it closes. */}
+                interface stays at old.melittologist.org, and still takes volunteer
+                determinations until it closes. Volunteers were told that would be on
+                31 December 2026; it will be later, so the notice gives no date. */}
             <p id='oldBeelineNotice' role='note'>
-                This is the old Beeline. You can keep entering your determinations here
-                through December 2026. The new Beeline is at{' '}
+                This is the old Beeline, and it is closing soon. Please enter your
+                determinations in the new Beeline, at{' '}
                 <a href='https://melittologist.org/'>melittologist.org</a>.
             </p>
             <main>
